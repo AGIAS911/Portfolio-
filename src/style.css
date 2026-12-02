@@ -1,4 +1,3 @@
-
 * {
     box-sizing: border-box;
     margin: 0;
@@ -34,12 +33,7 @@ body {
     position: absolute;
     inset: 0;
     background-color: #64ffda;
-    clip-path: polygon(50% 0%,
-            100% 25%,
-            100% 75%,
-            50% 100%,
-            0% 75%,
-            0% 25%);
+    clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
     transition: all 0.3s ease;
 }
 
@@ -48,12 +42,7 @@ body {
     position: absolute;
     inset: 2px;
     background-color: #0a192f;
-    clip-path: polygon(50% 0%,
-            100% 25%,
-            100% 75%,
-            50% 100%,
-            0% 75%,
-            0% 25%);
+    clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
 }
 
 .logo-char {
@@ -141,10 +130,11 @@ body {
 .hero {
     display: flex;
     flex-direction: column;
-    justify-content: start;
+    justify-content: flex-start;
     width: 100%;
+    min-height: auto;
     margin-top: 150px;
-    
+    margin-bottom: 50px;
 }
 
 .span-name {
@@ -206,6 +196,15 @@ body {
     max-width: 1000px;
     margin: 100px auto;
     gap: 50px;
+}
+
+#about,
+#experience,
+#projects,
+#contact {
+    padding-top: 80px;
+    margin-top: 0;
+    margin-bottom: 100px;
 }
 
 .section-content {
@@ -444,7 +443,6 @@ html {
         opacity: 0;
         transform: translateY(5px);
     }
-
     to {
         opacity: 1;
         transform: translateY(0);
@@ -534,6 +532,7 @@ html {
 .contact-form {
     max-width: 700px;
     margin: 0 auto;
+    margin-bottom: 100px;
 }
 
 .form-group {
@@ -585,7 +584,6 @@ html {
     background-color: rgba(100, 255, 218, 0.1);
 }
 
-
 .footer-container {
     display: flex;
     flex-direction: row;
@@ -599,6 +597,17 @@ html {
 @media (max-width: 900px) {
     .section-container {
         flex-direction: column;
+        margin: 80px auto;
+        gap: 40px;
+    }
+
+    #about,
+    #experience,
+    #projects,
+    #contact {
+        padding-top: 60px;
+        margin-top: 0;
+        margin-bottom: 60px;
     }
 
     .section-content {
@@ -608,7 +617,9 @@ html {
     .hero {
         margin-left: 20px;
         padding-left: 0;
-        margin-top: 130px;
+        margin-top: 150px;
+        min-height: auto;
+        margin-bottom: 50px;
     }
 
     .span-name {
@@ -691,6 +702,22 @@ html {
 }
 
 @media (max-width: 600px) {
+    .section-container {
+        flex-direction: column;
+        margin-top: 60px;
+        margin-bottom: 60px;
+        gap: 40px;
+    }
+
+    #about,
+    #experience,
+    #projects,
+    #contact {
+        padding-top: 60px;
+        margin-top: 0;
+        margin-bottom: 40px;
+    }
+
     .projects-grid {
         grid-template-columns: 1fr;
     }
@@ -737,8 +764,10 @@ html {
 
     .hero {
         margin-left: 20px;
-        margin-top: 160px;
+        margin-top: 150px;
+        margin-bottom: 50px;
         padding-left: 0;
+        min-height: auto;
     }
 
     .span-name {
@@ -763,35 +792,34 @@ html {
 
     .image-wrapper {
         height: 260px;
+        margin-top: 40px;
     }
 
     .grid-container {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 15px;
-    width: fit-content;
-    margin: 0 auto;
-}
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+        width: fit-content;
+        margin: 40px auto 0 auto;
+    }
 
-.grid-container h4 {
-    grid-column: 1 / -1;
-}
+    .grid-container h4 {
+        grid-column: 1 / -1;
+    }
 
     .grid-card {
         width: 100%;
     }
 
- 
-.social-sidebar {
-        position: absolute;
-        bottom: 20px;
-        left: 0;
-        width: 100%;
-        height: auto;
-        opacity: 1 !important;
-        z-index: 100;
+    .social-sidebar {
+        position: static !important;
         display: flex;
         justify-content: center;
+        width: 100%;
+        opacity: 1 !important;
+        margin-top: 40px;
+        margin-bottom: 20px;
+        z-index: 100;
     }
 
     .social-list {
@@ -806,7 +834,7 @@ html {
     }
 
     .social-list li {
-        margin: 0;
+        margin: 0 !important;
         padding: 0;
     }
 
@@ -817,11 +845,11 @@ html {
     }
 
     .social-list::after {
-        display: none;
+        display: none !important;
     }
 
     .footer-container {
-        padding-bottom: 80px;
+        padding-bottom: 40px;
         flex-direction: column;
         text-align: center;
     }

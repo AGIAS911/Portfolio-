@@ -1,68 +1,16 @@
-# Personal Portfolio Website
+# React + Vite
 
-A personal developer portfolio website showcasing my skills, experience, projects, and contact information.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-## About
-This portfolio was created to present my journey as a Computer Information Systems graduate and aspiring full-stack developer. 
-It includes sections for:
-- About Me
-- Skills
-- Experience
-- Projects
-- Contact
+Currently, two official plugins are available:
 
-## Technologies
-- HTML5
-- CSS3
-- Responsive Web Design
-- Font Awesome
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## Features
-- Responsive design for desktop, tablet, and mobile
-- Fixed navigation header
-- Smooth scrolling
-- Interactive experience tabs
-- Project cards with hover effects
-- Social media links
-- Contact form
-- CSS animations and transitions
-- Mobile-friendly layout
+## React Compiler
 
-## Project Structure
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-```text
-Portfolio/
-├── assets/
-│   ├── logo.png
-│   ├── logo2.png
-│   └── myPic.jpg
-├── files/
-│   └── Anas_Abualsuod_CV.pdf
-├── project/
-│   ├── index.html
-│   └── style.css
-└── README.md
-```
+## Expanding the ESLint configuration
 
-## Getting Started
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/AGIAS911/Portfolio.git
-   ```
-2. Open the project folder.
-3. Navigate to the `project` folder and open `index.html` in your browser.
-
-*No additional installation or dependencies are required.*
-
-## Preview
-<!-- Add a screenshot of your portfolio to the assets folder and link it here: -->
-![Portfolio Preview](../assets/portfolio-preview.png)
-
-## Contact
-You can find me on:
-- [GitHub](https://github.com/AGIAS911)
-- [LinkedIn](https://www.linkedin.com/in/anasalsuod/) <!-- Add your LinkedIn URL -->
-- [Email](anasgabuasluod@gmail.com) <!-- Add your Email -->
-
-## License
-This project is for personal portfolio purposes.
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
